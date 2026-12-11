@@ -53,13 +53,13 @@
       "ratio_airbnb_zonaprop": 71.4,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 955000,
       "mediana_precio_1amb_ult": 670000,
       "mediana_expensas_ult": 166000,
-      "esfuerzo_alquiler_pct": 65.8,
-      "esfuerzo_1amb_pct": 57.6
+      "esfuerzo_alquiler_pct": 70.7,
+      "esfuerzo_1amb_pct": 61.9
     },
     {
       "barrio": "Almagro",
@@ -98,13 +98,13 @@
       "ratio_airbnb_zonaprop": 29.7,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 900000,
       "mediana_precio_1amb_ult": 620000,
       "mediana_expensas_ult": 190000,
-      "esfuerzo_alquiler_pct": 74.4,
-      "esfuerzo_1amb_pct": 67
+      "esfuerzo_alquiler_pct": 80,
+      "esfuerzo_1amb_pct": 72
     },
     {
       "barrio": "Balvanera",
@@ -143,13 +143,13 @@
       "ratio_airbnb_zonaprop": 27.6,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 850000,
       "mediana_precio_1amb_ult": 550000,
       "mediana_expensas_ult": 180000,
-      "esfuerzo_alquiler_pct": 70.3,
-      "esfuerzo_1amb_pct": 60.3
+      "esfuerzo_alquiler_pct": 75.6,
+      "esfuerzo_1amb_pct": 64.9
     },
     {
       "barrio": "Barracas",
@@ -188,13 +188,13 @@
       "ratio_airbnb_zonaprop": 59.9,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 1059000,
       "mediana_precio_1amb_ult": 660000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 93.6,
-      "esfuerzo_1amb_pct": 76
+      "esfuerzo_alquiler_pct": 100.7,
+      "esfuerzo_1amb_pct": 81.8
     },
     {
       "barrio": "Belgrano",
@@ -233,13 +233,13 @@
       "ratio_airbnb_zonaprop": 18,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1322000,
       "mediana_precio_1amb_ult": 750000,
       "mediana_expensas_ult": 271000,
-      "esfuerzo_alquiler_pct": 91.1,
-      "esfuerzo_1amb_pct": 70.3
+      "esfuerzo_alquiler_pct": 97.9,
+      "esfuerzo_1amb_pct": 75.6
     },
     {
       "barrio": "Boedo",
@@ -278,13 +278,13 @@
       "ratio_airbnb_zonaprop": 27.2,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 870000,
       "mediana_precio_1amb_ult": 600000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 71.9,
-      "esfuerzo_1amb_pct": 66.1
+      "esfuerzo_alquiler_pct": 77.3,
+      "esfuerzo_1amb_pct": 71.1
     },
     {
       "barrio": "Caballito",
@@ -323,13 +323,13 @@
       "ratio_airbnb_zonaprop": 10.4,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 1020000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 84.3,
-      "esfuerzo_1amb_pct": 70.3
+      "esfuerzo_alquiler_pct": 90.7,
+      "esfuerzo_1amb_pct": 75.6
     },
     {
       "barrio": "Chacarita",
@@ -368,13 +368,13 @@
       "ratio_airbnb_zonaprop": 54.9,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 975000,
       "mediana_precio_1amb_ult": 690000,
       "mediana_expensas_ult": 230000,
-      "esfuerzo_alquiler_pct": 67.2,
-      "esfuerzo_1amb_pct": 63.4
+      "esfuerzo_alquiler_pct": 72.2,
+      "esfuerzo_1amb_pct": 68.1
     },
     {
       "barrio": "Coghlan",
@@ -413,13 +413,13 @@
       "ratio_airbnb_zonaprop": 23.1,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1004000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 69.2,
-      "esfuerzo_1amb_pct": 58.6
+      "esfuerzo_alquiler_pct": 74.4,
+      "esfuerzo_1amb_pct": 63
     },
     {
       "barrio": "Colegiales",
@@ -458,13 +458,13 @@
       "ratio_airbnb_zonaprop": 14.9,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1169500,
       "mediana_precio_1amb_ult": 700000,
       "mediana_expensas_ult": 230000,
-      "esfuerzo_alquiler_pct": 80.6,
-      "esfuerzo_1amb_pct": 64.1
+      "esfuerzo_alquiler_pct": 86.6,
+      "esfuerzo_1amb_pct": 68.9
     },
     {
       "barrio": "Constitucion",
@@ -503,13 +503,13 @@
       "ratio_airbnb_zonaprop": 164.7,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 755000,
       "mediana_precio_1amb_ult": 495000,
       "mediana_expensas_ult": 157500,
-      "esfuerzo_alquiler_pct": 62.4,
-      "esfuerzo_1amb_pct": 53.9
+      "esfuerzo_alquiler_pct": 67.1,
+      "esfuerzo_1amb_pct": 58
     },
     {
       "barrio": "Flores",
@@ -548,13 +548,13 @@
       "ratio_airbnb_zonaprop": 12,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 890000,
       "mediana_precio_1amb_ult": 590000,
       "mediana_expensas_ult": 180000,
-      "esfuerzo_alquiler_pct": 73.6,
-      "esfuerzo_1amb_pct": 63.7
+      "esfuerzo_alquiler_pct": 79.1,
+      "esfuerzo_1amb_pct": 68.4
     },
     {
       "barrio": "Floresta",
@@ -593,13 +593,13 @@
       "ratio_airbnb_zonaprop": 10.4,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 815000,
       "mediana_precio_1amb_ult": 550000,
       "mediana_expensas_ult": 153000,
-      "esfuerzo_alquiler_pct": 67.4,
-      "esfuerzo_1amb_pct": 58.1
+      "esfuerzo_alquiler_pct": 72.4,
+      "esfuerzo_1amb_pct": 62.5
     },
     {
       "barrio": "La Boca",
@@ -638,13 +638,13 @@
       "ratio_airbnb_zonaprop": 97.9,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 907500,
       "mediana_precio_1amb_ult": 590000,
       "mediana_expensas_ult": 207000,
-      "esfuerzo_alquiler_pct": 80.2,
-      "esfuerzo_1amb_pct": 70.5
+      "esfuerzo_alquiler_pct": 86.3,
+      "esfuerzo_1amb_pct": 75.8
     },
     {
       "barrio": "Liniers",
@@ -683,13 +683,13 @@
       "ratio_airbnb_zonaprop": 10.7,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 869000,
       "mediana_precio_1amb_ult": 600000,
       "mediana_expensas_ult": 142500,
-      "esfuerzo_alquiler_pct": 76.8,
-      "esfuerzo_1amb_pct": 65.7
+      "esfuerzo_alquiler_pct": 82.6,
+      "esfuerzo_1amb_pct": 70.6
     },
     {
       "barrio": "Mataderos",
@@ -728,13 +728,13 @@
       "ratio_airbnb_zonaprop": 15.4,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 900000,
       "mediana_precio_1amb_ult": 595000,
       "mediana_expensas_ult": 130000,
-      "esfuerzo_alquiler_pct": 79.6,
-      "esfuerzo_1amb_pct": 64.1
+      "esfuerzo_alquiler_pct": 85.6,
+      "esfuerzo_1amb_pct": 68.9
     },
     {
       "barrio": "Monserrat",
@@ -773,13 +773,13 @@
       "ratio_airbnb_zonaprop": 90,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 950000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 190000,
-      "esfuerzo_alquiler_pct": 78.5,
-      "esfuerzo_1amb_pct": 69.4
+      "esfuerzo_alquiler_pct": 84.4,
+      "esfuerzo_1amb_pct": 74.7
     },
     {
       "barrio": "Monte Castro",
@@ -818,13 +818,13 @@
       "ratio_airbnb_zonaprop": 11.8,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 885000,
       "mediana_precio_1amb_ult": 590000,
       "mediana_expensas_ult": 150000,
-      "esfuerzo_alquiler_pct": 73.2,
-      "esfuerzo_1amb_pct": 61.2
+      "esfuerzo_alquiler_pct": 78.7,
+      "esfuerzo_1amb_pct": 65.8
     },
     {
       "barrio": "Nueva Pompeya",
@@ -863,13 +863,13 @@
       "ratio_airbnb_zonaprop": 25,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 755000,
       "mediana_precio_1amb_ult": 500000,
       "mediana_expensas_ult": 125000,
-      "esfuerzo_alquiler_pct": 66.8,
-      "esfuerzo_1amb_pct": 55.3
+      "esfuerzo_alquiler_pct": 71.8,
+      "esfuerzo_1amb_pct": 59.4
     },
     {
       "barrio": "Nuñez",
@@ -908,13 +908,13 @@
       "ratio_airbnb_zonaprop": 23.3,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1309000,
       "mediana_precio_1amb_ult": 780000,
       "mediana_expensas_ult": 250000,
-      "esfuerzo_alquiler_pct": 90.2,
-      "esfuerzo_1amb_pct": 71
+      "esfuerzo_alquiler_pct": 97,
+      "esfuerzo_1amb_pct": 76.3
     },
     {
       "barrio": "Palermo",
@@ -953,13 +953,13 @@
       "ratio_airbnb_zonaprop": 22.9,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1317478,
       "mediana_precio_1amb_ult": 760000,
       "mediana_expensas_ult": 250000,
-      "esfuerzo_alquiler_pct": 90.8,
-      "esfuerzo_1amb_pct": 69.6
+      "esfuerzo_alquiler_pct": 97.6,
+      "esfuerzo_1amb_pct": 74.8
     },
     {
       "barrio": "Parque Avellaneda",
@@ -998,13 +998,13 @@
       "ratio_airbnb_zonaprop": 50,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 864500,
       "mediana_precio_1amb_ult": 535000,
       "mediana_expensas_ult": 160000,
-      "esfuerzo_alquiler_pct": 76.4,
-      "esfuerzo_1amb_pct": 61.5
+      "esfuerzo_alquiler_pct": 82.2,
+      "esfuerzo_1amb_pct": 66.1
     },
     {
       "barrio": "Parque Chacabuco",
@@ -1043,13 +1043,13 @@
       "ratio_airbnb_zonaprop": 15.2,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 910000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 180000,
-      "esfuerzo_alquiler_pct": 75.2,
-      "esfuerzo_1amb_pct": 68.6
+      "esfuerzo_alquiler_pct": 80.9,
+      "esfuerzo_1amb_pct": 73.8
     },
     {
       "barrio": "Parque Chas",
@@ -1088,13 +1088,13 @@
       "ratio_airbnb_zonaprop": 28.6,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 960000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 160000,
-      "esfuerzo_alquiler_pct": 79.4,
-      "esfuerzo_1amb_pct": 67
+      "esfuerzo_alquiler_pct": 85.3,
+      "esfuerzo_1amb_pct": 72
     },
     {
       "barrio": "Parque Patricios",
@@ -1133,13 +1133,13 @@
       "ratio_airbnb_zonaprop": 24.4,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 950000,
       "mediana_precio_1amb_ult": 620000,
       "mediana_expensas_ult": 180000,
-      "esfuerzo_alquiler_pct": 78.5,
-      "esfuerzo_1amb_pct": 66.1
+      "esfuerzo_alquiler_pct": 84.4,
+      "esfuerzo_1amb_pct": 71.1
     },
     {
       "barrio": "Paternal",
@@ -1178,13 +1178,13 @@
       "ratio_airbnb_zonaprop": 14.9,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 900000,
       "mediana_precio_1amb_ult": 640000,
       "mediana_expensas_ult": 180000,
-      "esfuerzo_alquiler_pct": 62,
-      "esfuerzo_1amb_pct": 56.5
+      "esfuerzo_alquiler_pct": 66.7,
+      "esfuerzo_1amb_pct": 60.7
     },
     {
       "barrio": "Puerto Madero",
@@ -1223,7 +1223,7 @@
       "ratio_airbnb_zonaprop": 16,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 3931910,
       "mediana_precio_1amb_ult": 1600000,
@@ -1268,13 +1268,13 @@
       "ratio_airbnb_zonaprop": 12,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1188000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 250000,
-      "esfuerzo_alquiler_pct": 81.8,
-      "esfuerzo_1amb_pct": 62
+      "esfuerzo_alquiler_pct": 88,
+      "esfuerzo_1amb_pct": 66.7
     },
     {
       "barrio": "Retiro",
@@ -1313,13 +1313,13 @@
       "ratio_airbnb_zonaprop": 49.1,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 1290000,
       "mediana_precio_1amb_ult": 750000,
       "mediana_expensas_ult": 300000,
-      "esfuerzo_alquiler_pct": 106.6,
-      "esfuerzo_1amb_pct": 86.8
+      "esfuerzo_alquiler_pct": 114.7,
+      "esfuerzo_1amb_pct": 93.3
     },
     {
       "barrio": "Saavedra",
@@ -1358,13 +1358,13 @@
       "ratio_airbnb_zonaprop": 26.3,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1070000,
       "mediana_precio_1amb_ult": 750000,
       "mediana_expensas_ult": 190000,
-      "esfuerzo_alquiler_pct": 73.7,
-      "esfuerzo_1amb_pct": 64.8
+      "esfuerzo_alquiler_pct": 79.3,
+      "esfuerzo_1amb_pct": 69.6
     },
     {
       "barrio": "San Cristobal",
@@ -1403,13 +1403,13 @@
       "ratio_airbnb_zonaprop": 29.4,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 840500,
       "mediana_precio_1amb_ult": 590000,
       "mediana_expensas_ult": 180000,
-      "esfuerzo_alquiler_pct": 69.5,
-      "esfuerzo_1amb_pct": 63.7
+      "esfuerzo_alquiler_pct": 74.7,
+      "esfuerzo_1amb_pct": 68.4
     },
     {
       "barrio": "San Nicolas",
@@ -1448,13 +1448,13 @@
       "ratio_airbnb_zonaprop": 60.1,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 925500,
       "mediana_precio_1amb_ult": 560000,
       "mediana_expensas_ult": 194500,
-      "esfuerzo_alquiler_pct": 76.5,
-      "esfuerzo_1amb_pct": 62.4
+      "esfuerzo_alquiler_pct": 82.3,
+      "esfuerzo_1amb_pct": 67.1
     },
     {
       "barrio": "San Telmo",
@@ -1493,13 +1493,13 @@
       "ratio_airbnb_zonaprop": 109.9,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 950000,
       "mediana_precio_1amb_ult": 660000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 78.5,
-      "esfuerzo_1amb_pct": 71.1
+      "esfuerzo_alquiler_pct": 84.4,
+      "esfuerzo_1amb_pct": 76.4
     },
     {
       "barrio": "Velez Sarsfield",
@@ -1538,13 +1538,13 @@
       "ratio_airbnb_zonaprop": 20.5,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 827000,
       "mediana_precio_1amb_ult": 550000,
       "mediana_expensas_ult": 130000,
-      "esfuerzo_alquiler_pct": 68.4,
-      "esfuerzo_1amb_pct": 56.2
+      "esfuerzo_alquiler_pct": 73.5,
+      "esfuerzo_1amb_pct": 60.4
     },
     {
       "barrio": "Versalles",
@@ -1583,13 +1583,13 @@
       "ratio_airbnb_zonaprop": 15.4,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 810000,
       "mediana_precio_1amb_ult": 695000,
       "mediana_expensas_ult": 120000,
-      "esfuerzo_alquiler_pct": 67,
-      "esfuerzo_1amb_pct": 67.4
+      "esfuerzo_alquiler_pct": 72,
+      "esfuerzo_1amb_pct": 72.4
     },
     {
       "barrio": "Villa Crespo",
@@ -1628,13 +1628,13 @@
       "ratio_airbnb_zonaprop": 34.8,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 977000,
       "mediana_precio_1amb_ult": 690000,
       "mediana_expensas_ult": 194000,
-      "esfuerzo_alquiler_pct": 67.3,
-      "esfuerzo_1amb_pct": 60.9
+      "esfuerzo_alquiler_pct": 72.4,
+      "esfuerzo_1amb_pct": 65.5
     },
     {
       "barrio": "Villa Del Parque",
@@ -1673,13 +1673,13 @@
       "ratio_airbnb_zonaprop": 16.3,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 923000,
       "mediana_precio_1amb_ult": 650000,
       "mediana_expensas_ult": 173000,
-      "esfuerzo_alquiler_pct": 63.6,
-      "esfuerzo_1amb_pct": 56.7
+      "esfuerzo_alquiler_pct": 68.4,
+      "esfuerzo_1amb_pct": 61
     },
     {
       "barrio": "Villa Devoto",
@@ -1718,13 +1718,13 @@
       "ratio_airbnb_zonaprop": 17.7,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1010000,
       "mediana_precio_1amb_ult": 670000,
       "mediana_expensas_ult": 176737,
-      "esfuerzo_alquiler_pct": 69.6,
-      "esfuerzo_1amb_pct": 58.3
+      "esfuerzo_alquiler_pct": 74.8,
+      "esfuerzo_1amb_pct": 62.7
     },
     {
       "barrio": "Villa Gral. Mitre",
@@ -1763,13 +1763,13 @@
       "ratio_airbnb_zonaprop": 27.8,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 818500,
       "mediana_precio_1amb_ult": 630000,
       "mediana_expensas_ult": 160000,
-      "esfuerzo_alquiler_pct": 56.4,
-      "esfuerzo_1amb_pct": 54.4
+      "esfuerzo_alquiler_pct": 60.6,
+      "esfuerzo_1amb_pct": 58.5
     },
     {
       "barrio": "Villa Lugano",
@@ -1808,13 +1808,13 @@
       "ratio_airbnb_zonaprop": 8.8,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 800000,
       "mediana_precio_1amb_ult": 550000,
       "mediana_expensas_ult": 100000,
-      "esfuerzo_alquiler_pct": 70.7,
-      "esfuerzo_1amb_pct": 57.5
+      "esfuerzo_alquiler_pct": 76.1,
+      "esfuerzo_1amb_pct": 61.8
     },
     {
       "barrio": "Villa Luro",
@@ -1853,13 +1853,13 @@
       "ratio_airbnb_zonaprop": 18.2,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 870000,
       "mediana_precio_1amb_ult": 600000,
       "mediana_expensas_ult": 150000,
-      "esfuerzo_alquiler_pct": 71.9,
-      "esfuerzo_1amb_pct": 62
+      "esfuerzo_alquiler_pct": 77.3,
+      "esfuerzo_1amb_pct": 66.7
     },
     {
       "barrio": "Villa Ortuzar",
@@ -1898,13 +1898,13 @@
       "ratio_airbnb_zonaprop": 34.6,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1018600,
       "mediana_precio_1amb_ult": 700000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 70.2,
-      "esfuerzo_1amb_pct": 62
+      "esfuerzo_alquiler_pct": 75.5,
+      "esfuerzo_1amb_pct": 66.7
     },
     {
       "barrio": "Villa Pueyrredon",
@@ -1943,13 +1943,13 @@
       "ratio_airbnb_zonaprop": 6.4,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 862550,
       "mediana_precio_1amb_ult": 600000,
       "mediana_expensas_ult": 150000,
-      "esfuerzo_alquiler_pct": 59.4,
-      "esfuerzo_1amb_pct": 51.7
+      "esfuerzo_alquiler_pct": 63.9,
+      "esfuerzo_1amb_pct": 55.6
     },
     {
       "barrio": "Villa Real",
@@ -1988,12 +1988,12 @@
       "ratio_airbnb_zonaprop": 200,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 805000,
       "mediana_precio_1amb_ult": null,
       "mediana_expensas_ult": 105000,
-      "esfuerzo_alquiler_pct": 66.6,
+      "esfuerzo_alquiler_pct": 71.6,
       "esfuerzo_1amb_pct": null
     },
     {
@@ -2033,13 +2033,13 @@
       "ratio_airbnb_zonaprop": null,
       "zona_etoi": 3,
       "zona_nombre": "Sur",
-      "ingreso_mediano_zona": 1130987,
+      "ingreso_mediano_zona": 1051868,
       "ingreso_mediano_base": 935000,
       "mediana_costo_ult": 1080000,
       "mediana_precio_1amb_ult": 875000,
       "mediana_expensas_ult": 100000,
-      "esfuerzo_alquiler_pct": 95.5,
-      "esfuerzo_1amb_pct": 86.2
+      "esfuerzo_alquiler_pct": 102.7,
+      "esfuerzo_1amb_pct": 92.7
     },
     {
       "barrio": "Villa Santa Rita",
@@ -2078,13 +2078,13 @@
       "ratio_airbnb_zonaprop": 10.7,
       "zona_etoi": 2,
       "zona_nombre": "Centro",
-      "ingreso_mediano_zona": 1209612,
+      "ingreso_mediano_zona": 1124993,
       "ingreso_mediano_base": 1000000,
       "mediana_costo_ult": 880000,
       "mediana_precio_1amb_ult": 600000,
       "mediana_expensas_ult": 171000,
-      "esfuerzo_alquiler_pct": 72.8,
-      "esfuerzo_1amb_pct": 63.7
+      "esfuerzo_alquiler_pct": 78.2,
+      "esfuerzo_1amb_pct": 68.5
     },
     {
       "barrio": "Villa Urquiza",
@@ -2123,13 +2123,13 @@
       "ratio_airbnb_zonaprop": 11.4,
       "zona_etoi": 1,
       "zona_nombre": "Norte",
-      "ingreso_mediano_zona": 1451534,
+      "ingreso_mediano_zona": 1349991,
       "ingreso_mediano_base": 1200000,
       "mediana_costo_ult": 1050000,
       "mediana_precio_1amb_ult": 680000,
       "mediana_expensas_ult": 200000,
-      "esfuerzo_alquiler_pct": 72.3,
-      "esfuerzo_1amb_pct": 60.6
+      "esfuerzo_alquiler_pct": 77.8,
+      "esfuerzo_1amb_pct": 65.2
     },
     {
       "barrio": "FUERA_DE_CABA",
@@ -18216,30 +18216,30 @@
     }
   ],
   "etoi": {
-    "fuente": "ETOI 261 - 1er trimestre 2026",
-    "nota": "Ingresos base: ETOI 261 - 1er trimestre 2026. Ajustados por IPC CABA a 2026-11 (factor: 1.21).",
-    "caba_total": 1209612,
+    "fuente": "ETOI 262 - 2do trimestre 2026",
+    "nota": "Ingresos base: ETOI 262 - 2do trimestre 2026. Ajustados por IPC CABA a 2026-11 (factor: 1.125).",
+    "caba_total": 1124993,
     "caba_total_base": 1000000,
-    "factor_ajuste_ipc": 1.21,
-    "ipc_base_periodo": "2026-01 a 2026-02 a 2026-03",
+    "factor_ajuste_ipc": 1.125,
+    "ipc_base_periodo": "2026-04 a 2026-05 a 2026-06",
     "ipc_actual_periodo": "2026-11",
     "zonas": [
       {
         "zona": 1,
         "nombre": "Norte",
-        "ingreso_mediano": 1451534,
+        "ingreso_mediano": 1349991,
         "ingreso_base": 1200000
       },
       {
         "zona": 2,
         "nombre": "Centro",
-        "ingreso_mediano": 1209612,
+        "ingreso_mediano": 1124993,
         "ingreso_base": 1000000
       },
       {
         "zona": 3,
         "nombre": "Sur",
-        "ingreso_mediano": 1130987,
+        "ingreso_mediano": 1051868,
         "ingreso_base": 935000
       }
     ]
